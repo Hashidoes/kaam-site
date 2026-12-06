@@ -1,0 +1,33 @@
+/* Kaam's colours: cream, navy and cobalt by day; deep navy and amber in the evening. */
+:root {
+  --ground: #FFFEEA; --ink: #214A6B; --muted: #3F5B75; --title: #045DD0;
+  --raised: #CDDEE5; --line: rgba(33, 74, 107, 0.16); --link: #045DD0; color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --ground: #0C305F; --ink: #FFFEEA; --muted: #C8DEEF; --title: #FFB402;
+    --raised: #214A6B; --line: rgba(255, 254, 234, 0.18); --link: #FFD41B; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 400 17px/1.6 Inter, system-ui, -apple-system, "Segoe UI", sans-serif; }
+header, main, footer { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+header { padding-top: 28px; }
+.home { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-weight: 800; font-size: 20px; }
+.mark { display: block; }
+main { padding-top: 32px; padding-bottom: 48px; }
+h1 { color: var(--title); font-size: clamp(30px, 6vw, 40px); line-height: 1.15; letter-spacing: -0.5px; margin: 0 0 12px; }
+h2 { font-size: 22px; margin: 40px 0 8px; }
+p, li { max-width: 65ch; }
+a { color: var(--link); text-underline-offset: 3px; }
+strong { font-weight: 700; }
+ul, ol { padding-left: 1.3em; }
+li { margin: 6px 0; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 15px; display: block; overflow-x: auto; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+th { background: var(--raised); }
+.hero { padding: 32px 0 8px; }
+.lede { font-size: 20px; color: var(--muted); }
+.cards { list-style: none; padding: 0; display: grid; gap: 12px; margin-top: 24px; }
+.cards a { display: block; padding: 18px 20px; border-radius: 24px; background: var(--raised); color: var(--ink); text-decoration: none; font-weight: 600; }
+.cards a:hover, .cards a:focus-visible { outline: 2px solid var(--link); }
+footer { border-top: 1px solid var(--line); padding-top: 20px; padding-bottom: 40px; color: var(--muted); font-size: 15px; }
+footer nav { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-bottom: 8px; }
