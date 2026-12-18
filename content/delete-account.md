@@ -20,6 +20,7 @@ If you've uninstalled Kaam or can't sign in, email **hello.kaamapp@gmail.com** f
 - Your place in every household you belong to
 - Your private tasks
 - Your record of wrong invite codes
+- Your phone's push address, so reminders stop
 
 ## What stays, and why
 

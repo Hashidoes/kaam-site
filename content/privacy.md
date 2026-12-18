@@ -1,6 +1,6 @@
 # Kaam privacy policy
 
-**Effective:** 30 November 2026
+**Effective:** 18 December 2026
 
 Kaam is a shared to-do list for the people you live with. This page explains what Kaam keeps about you, who can see it, and how to remove it. If anything here is unclear, write to us at **hello.kaamapp@gmail.com**.
 
@@ -12,12 +12,13 @@ Kaam is a shared to-do list for the people you live with. This page explains wha
 | The **name** you give | So the people you live with know who's who. |
 | Your **household**: its name, its invite code, and who's in it | So you can share a list with them. This includes people an admin added without the app (just a name). |
 | Your **tasks**: what they are, who they're for, when they're due, how often they repeat, notes, and when they were done and by whom | This is the list itself, and the weekly totals on the Scores screen. |
+| Your phone's **push address**: a code from Expo's push service that lets us reach this copy of Kaam, and whether it's iOS or Android | To send task reminders, even when Kaam is closed. It's removed when you sign out or delete your account. |
 | **Crash reports**: what went wrong, on which screen, your phone's system (iOS or Android) and the app version | To find and fix problems. They're linked to your account and kept for 90 days. |
 | Wrong **invite codes** you've tried | To stop people guessing their way into a household. Kept for one day. |
 
 Kaam doesn't collect your location, contacts, photos or anything else on your phone. There are no ads, no tracking across other apps, and we don't sell or rent anyone's information.
 
-Reminders are set up on your own phone. Kaam doesn't send them through a server.
+Reminders are sent by Kaam's server when a task is due. A reminder holds the task's title and its time, and it passes through Expo's push service and then Apple (on iPhone) or Google (on Android) to reach your phone. You can turn a task's reminder off when you add or edit it, or turn off Kaam's notifications in your phone's settings.
 
 ## Who can see it
 
@@ -30,7 +31,9 @@ Reminders are set up on your own phone. Kaam doesn't send them through a server.
 
 - **Supabase** hosts Kaam's database and sign-in, in the Tokyo (Japan) region.
 - **Brevo** sends the emails with your sign-in code.
-- **Google**, only if you choose "Continue with Google".
+- **Expo** passes task reminders on to your phone.
+- **Google** delivers reminders to Android phones (Firebase Cloud Messaging), and signs you in if you choose "Continue with Google".
+- **Apple** delivers reminders to iPhones.
 
 They handle the data only to provide those services to Kaam.
 
