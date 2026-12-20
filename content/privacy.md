@@ -1,6 +1,6 @@
 # Kaam privacy policy
 
-**Effective:** 18 December 2026
+**Effective:** 20 December 2026
 
 Kaam is a shared to-do list for the people you live with. This page explains what Kaam keeps about you, who can see it, and how to remove it. If anything here is unclear, write to us at **hello.kaamapp@gmail.com**.
 
@@ -16,9 +16,11 @@ Kaam is a shared to-do list for the people you live with. This page explains wha
 | **Crash reports**: what went wrong, on which screen, your phone's system (iOS or Android) and the app version | To find and fix problems. They're linked to your account and kept for 90 days. |
 | Wrong **invite codes** you've tried | To stop people guessing their way into a household. Kept for one day. |
 
-Kaam doesn't collect your location, contacts, photos or anything else on your phone. There are no ads, no tracking across other apps, and we don't sell or rent anyone's information.
+Kaam doesn't collect your location, contacts, photos, voice recordings or anything else on your phone. There are no ads, no tracking across other apps, and we don't sell or rent anyone's information.
 
 Reminders are sent by Kaam's server when a task is due. A reminder holds the task's title and its time, and it passes through Expo's push service and then Apple (on iPhone) or Google (on Android) to reach your phone. You can turn a task's reminder off when you add or edit it, or turn off Kaam's notifications in your phone's settings.
+
+If you add a task by voice, your phone's own speech service (Google on Android, Apple on iPhone) turns what you say into words, and may send the sound to Google or Apple to do it. Kaam uses the microphone only while it shows "Listening…", never records or keeps the sound, and gets back only the words, which fill in the task for you to check. Only the task you save is kept. You can always type instead, and turn off Kaam's microphone access in your phone's settings.
 
 ## Who can see it
 
@@ -32,8 +34,8 @@ Reminders are sent by Kaam's server when a task is due. A reminder holds the tas
 - **Supabase** hosts Kaam's database and sign-in, in the Tokyo (Japan) region.
 - **Brevo** sends the emails with your sign-in code.
 - **Expo** passes task reminders on to your phone.
-- **Google** delivers reminders to Android phones (Firebase Cloud Messaging), and signs you in if you choose "Continue with Google".
-- **Apple** delivers reminders to iPhones.
+- **Google** delivers reminders to Android phones (Firebase Cloud Messaging), and signs you in if you choose "Continue with Google", and turns speech into words when you add a task by voice on Android.
+- **Apple** delivers reminders to iPhones, and turns speech into words when you add a task by voice on iPhone.
 
 They handle the data only to provide those services to Kaam.
 
